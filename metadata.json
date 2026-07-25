@@ -1,0 +1,10 @@
+{
+  "name": "Atlas Dubs",
+  "description": "Atlas Dubs - Premium Anime & Donghua Streaming, Web Novels, Direct Downloads, and AI-Powered Donghua Discovery & Voice Tools.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
